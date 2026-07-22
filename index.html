@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:#ffeef5;
+font-family:Arial,sans-serif;
+overflow:hidden;
+}
+img{
+width:170px;
+}
+h2{
+color:#ff4d6d;
+}
+button{
+padding:12px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin:10px;
+}
+#yes{
+background:#4CAF50;
+color:white;
+}
+#no{
+background:#f44336;
+color:white;
+position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<img src="https://media.tenor.com/8Qx8P5JrQ4YAAAAi/cute-cat.gif">
+<h2>Do you love me? ❤️</h2>
+
+<div>
+<button id="yes">YES</button>
+<button id="no">NO</button>
+</div>
+
+<script>
+const no=document.getElementById("no");
+
+no.addEventListener("mouseover",()=>{
+no.style.left=Math.random()*(window.innerWidth-100)+"px";
+no.style.top=Math.random()*(window.innerHeight-100)+"px";
+});
+
+document.getElementById("yes").onclick=function(){
+document.body.innerHTML=`
+<div style="display:flex;justify-content:center;align-items:center;height:100vh;flex-direction:column;background:#ffeef5;">
+<h1 style="color:#ff4d6d;font-size:45px;">❤️ أنا أيضًا أحبك ❤️</h1>
+<p style="font-size:25px;">🥰</p>
+</div>`;
+}
+</script>
+
+</body>
+</html>
